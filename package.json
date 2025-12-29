@@ -1,0 +1,25 @@
+{
+  "name": "@bountydotnew/discord-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch index.ts",
+    "start": "bun run index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@bountydotnew/api": "^0.1.0",
+    "@bountydotnew/db": "^0.1.0",
+    "@bountydotnew/env": "^0.1.0",
+    "@bountydotnew/reacord": "^0.1.0",
+    "@effect-atom/atom-react": "^0.4.4",
+    "discord.js": "^14.25.1",
+    "react": "^19.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "@types/react": "19.2.2",
+    "typescript": "^5.8.3"
+  }
+}
