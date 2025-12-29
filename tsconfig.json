@@ -1,5 +1,5 @@
 {
-  "extends": "@bounty/typescript-config/base.json",
+  "extends": "@bountydotnew/typescript-config/base.json",
   "compilerOptions": {
     "outDir": "./dist",
     "rootDir": "./",
