@@ -10,7 +10,7 @@ import {
   TextDisplay,
   makeReacord,
 } from '@bountydotnew/reacord';
-import { SlashCommandBuilder as Builder, Routes, REST } from 'discord.js';
+import { SlashCommandBuilder as Builder, Routes, REST, MessageFlags } from 'discord.js';
 import { Runtime } from 'effect';
 import { account } from '@bountydotnew/db/src/schema/auth';
 import { eq, and } from 'drizzle-orm';
